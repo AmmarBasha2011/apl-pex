@@ -1,0 +1,20 @@
+{
+  "name": "pex",
+  "package": "pex",
+  "version": "1.0.0",
+  "title": "مكتبة pex — مكتبة pex للغة APL للغة APL",
+  "description": "مكتبة pex للغة APL. كلمات عربية للغة APL تلف حزمة pex.",
+  "entry": "pex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pex"
+}
