@@ -24,7 +24,7 @@ pip install pex
 
 ## الكلمات اللي بتضيفها
 
-**1947 عنصراً عربياً** (الدوال: 1667، الثوابت: 280).
+**1933 عنصراً عربياً** (الدوال: 1655، الثوابت: 278).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1202,10 +1202,6 @@ pip install pex
 | `بيكس_سوبروسيس_لاونتش_بيثون_دايمون` | `pex.subprocess.launch_python_daemon` | دالة |
 | `بيكس_سي_بويلد` | `pex.scie.build` | دالة |
 | `بيكس_سي_ريجيستير_خيارات` | `pex.scie.register_options` | دالة |
-| `بيكس_سي_ريساورك_بيندينج_اكتب_بيندينجس` | `pex.scie.resource-binding.write_bindings` | دالة |
-| `بيكس_سي_ريساورك_بيندينج_بيند_ريساورك_باثس` | `pex.scie.resource-binding.bind_resource_paths` | دالة |
-| `بيكس_سي_ريساورك_بيندينج_ريساورك_بيندينج_خطأ` | `pex.scie.resource-binding.ResourceBindingError` | دالة |
-| `بيكس_سي_ريساورك_بيندينج_يمبورتيد_ملف` | `pex.scie.resource-binding.imported_file` | دالة |
 | `بيكس_سي_ريندير_خيارات` | `pex.scie.render_options` | دالة |
 | `بيكس_سي_سينك_إنشاء_مانيفيستس` | `pex.scie.science.create_manifests` | دالة |
 | `بيكس_سي_سينك_بويلد` | `pex.scie.science.build` | دالة |
@@ -1215,14 +1211,6 @@ pip install pex
 | `بيكس_سي_سينك_مانيفيست_بيناري_اسم` | `pex.scie.science.Manifest.binary_name` | دالة |
 | `بيكس_سي_سينك_مانيفيست_كواليفيد_بيناري_اسم` | `pex.scie.science.Manifest.qualified_binary_name` | دالة |
 | `بيكس_سي_سينك_ينسور_سينك` | `pex.scie.science.ensure_science` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_إنشاء_بيندينج` | `pex.scie.configure-binding.create_binding` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_اكتب_بيندينجس` | `pex.scie.configure-binding.write_bindings` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_برومبت_ديسكتوب_ينستال` | `pex.scie.configure-binding.prompt_desktop_install` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_بيكس_دير_نوت_فاوند` | `pex.scie.configure-binding.PexDirNotFound` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_جد_بيكس_دير` | `pex.scie.configure-binding.find_pex_dir` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_ديسكتوب_ونينستال` | `pex.scie.configure-binding.desktop_uninstall` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_ديسكتوب_ينستال` | `pex.scie.configure-binding.desktop_install` | دالة |
-| `بيكس_سي_كونفيجور_بيندينج_ونينستال_خطأ` | `pex.scie.configure-binding.UninstallError` | دالة |
 | `بيكس_سي_موديل_بروفيدير` | `pex.scie.model.Provider` | دالة |
 | `بيكس_سي_موديل_بلاتفورم_نامينج_ستيل` | `pex.scie.model.PlatformNamingStyle` | دالة |
 | `بيكس_سي_موديل_بوسي_بوكس_ينتري_بوينتس` | `pex.scie.model.BusyBoxEntryPoints` | دالة |
@@ -1867,13 +1855,11 @@ pip install pex
 | `بيكس_سوبروسيس_TYPE_تشيكينج` | `pex.subprocess.TYPE_CHECKING` | ثابت |
 | `بيكس_سوبروسيس_نوافذ` | `pex.subprocess.WINDOWS` | ثابت |
 | `بيكس_سي_TYPE_تشيكينج` | `pex.scie.TYPE_CHECKING` | ثابت |
-| `بيكس_سي_ريساورك_بيندينج_TYPE_تشيكينج` | `pex.scie.resource-binding.TYPE_CHECKING` | ثابت |
 | `بيكس_سي_سينك_PTEX_فيرسيون` | `pex.scie.science.PTEX_VERSION` | ثابت |
 | `بيكس_سي_سينك_SCIE_JUMP_فيرسيون` | `pex.scie.science.SCIE_JUMP_VERSION` | ثابت |
 | `بيكس_سي_سينك_TYPE_تشيكينج` | `pex.scie.science.TYPE_CHECKING` | ثابت |
 | `بيكس_سي_سينك_ريليسيس_URL` | `pex.scie.SCIENCE_RELEASES_URL` | ثابت |
 | `بيكس_سي_سينك_سينك_ريليسيس_URL` | `pex.scie.science.SCIENCE_RELEASES_URL` | ثابت |
-| `بيكس_سي_كونفيجور_بيندينج_TYPE_تشيكينج` | `pex.scie.configure-binding.TYPE_CHECKING` | ثابت |
 | `بيكس_سي_موديل_TYPE_تشيكينج` | `pex.scie.model.TYPE_CHECKING` | ثابت |
 | `بيكس_سيسكونفيج_EXE_يكستينسيون` | `pex.sysconfig.EXE_EXTENSION` | ثابت |
 | `بيكس_سيسكونفيج_TYPE_تشيكينج` | `pex.sysconfig.TYPE_CHECKING` | ثابت |
